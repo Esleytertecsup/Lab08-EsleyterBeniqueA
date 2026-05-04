@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Lab08-EsleyterBeniqueA.props" />
+</Project>
