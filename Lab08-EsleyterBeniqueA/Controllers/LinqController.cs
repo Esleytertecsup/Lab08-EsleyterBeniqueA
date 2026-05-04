@@ -14,7 +14,6 @@ public class LinqController : ControllerBase
         _linqService = linqService;
     }
 
-    // Ejercicio 1
     [HttpGet("clientes/nombre/{nombre}")]
     public async Task<IActionResult> GetClientesPorNombre(string nombre)
     {
@@ -22,7 +21,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 2
     [HttpGet("productos/precio-mayor/{precio}")]
     public async Task<IActionResult> GetProductosPorPrecio(decimal precio)
     {
@@ -30,7 +28,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 3
     [HttpGet("ordenes/{orderId}/detalle")]
     public async Task<IActionResult> GetDetalleOrden(int orderId)
     {
@@ -38,7 +35,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 4
     [HttpGet("ordenes/{orderId}/cantidad-total")]
     public async Task<IActionResult> GetCantidadTotalOrden(int orderId)
     {
@@ -46,7 +42,6 @@ public class LinqController : ControllerBase
         return Ok(new { OrderId = orderId, TotalQuantity = result });
     }
 
-    // Ejercicio 5
     [HttpGet("productos/mas-caro")]
     public async Task<IActionResult> GetProductoMasCaro()
     {
@@ -54,7 +49,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 6
     [HttpGet("ordenes/despues-de/{fecha}")]
     public async Task<IActionResult> GetOrdenesDespuesDeFecha(DateTime fecha)
     {
@@ -62,7 +56,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 7
     [HttpGet("productos/precio-promedio")]
     public async Task<IActionResult> GetPrecioPromedio()
     {
@@ -70,7 +63,6 @@ public class LinqController : ControllerBase
         return Ok(new { AveragePrice = result });
     }
 
-    // Ejercicio 8
     [HttpGet("productos/sin-descripcion")]
     public async Task<IActionResult> GetProductosSinDescripcion()
     {
@@ -78,7 +70,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 9
     [HttpGet("clientes/mas-pedidos")]
     public async Task<IActionResult> GetClienteConMasPedidos()
     {
@@ -86,7 +77,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 10
     [HttpGet("ordenes/todas-con-detalle")]
     public async Task<IActionResult> GetTodasOrdenesConDetalle()
     {
@@ -94,7 +84,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 11
     [HttpGet("clientes/{clientId}/productos")]
     public async Task<IActionResult> GetProductosPorCliente(int clientId)
     {
@@ -102,7 +91,6 @@ public class LinqController : ControllerBase
         return Ok(result);
     }
 
-    // Ejercicio 12
     [HttpGet("productos/{productId}/clientes")]
     public async Task<IActionResult> GetClientesPorProducto(int productId)
     {

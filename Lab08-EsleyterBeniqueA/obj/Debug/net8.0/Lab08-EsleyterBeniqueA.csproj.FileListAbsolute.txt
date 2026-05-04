@@ -109,3 +109,4 @@ C:\Users\beniq\RiderProjects\Lab08-EsleyterBeniqueA\Lab08-EsleyterBeniqueA\obj\D
 C:\Users\beniq\RiderProjects\Lab08-EsleyterBeniqueA\Lab08-EsleyterBeniqueA\obj\Debug\net8.0\Lab08-EsleyterBeniqueA.pdb
 C:\Users\beniq\RiderProjects\Lab08-EsleyterBeniqueA\Lab08-EsleyterBeniqueA\obj\Debug\net8.0\Lab08-EsleyterBeniqueA.genruntimeconfig.cache
 C:\Users\beniq\RiderProjects\Lab08-EsleyterBeniqueA\Lab08-EsleyterBeniqueA\obj\Debug\net8.0\ref\Lab08-EsleyterBeniqueA.dll
+C:\Users\beniq\RiderProjects\Lab08-EsleyterBeniqueA\Lab08-EsleyterBeniqueA\obj\Debug\net8.0\Lab08-EsleyterBeniqueA.sourcelink.json
